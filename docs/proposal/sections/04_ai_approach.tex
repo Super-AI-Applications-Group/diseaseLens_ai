@@ -1,0 +1,52 @@
+% !TeX root = ../main.tex
+
+% !TeX root = ../main.tex
+
+\section{AI Approach and Technical Architecture}
+
+DiseaseLens AI will integrate multiple artificial 
+intelligence techniques into a hybrid architecture:
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+
+    \item \textbf{\textcolor{Blue}{Supervised Learning:}}
+    Decision Tree, Random Forest and XGBoost classifiers 
+    will be compared to identify the most suitable model 
+    for infectious disease classification.
+
+    \item \textbf{\textcolor{Blue}{Probabilistic Reasoning:}}
+    Bayesian models will be explored to incorporate 
+    geographical and epidemiological information into 
+    disease ranking.
+
+    \item \textbf{\textcolor{Blue}{Anomaly Detection:}}
+    Isolation Forest will be used to identify atypical 
+    clinical cases and potential out-of-distribution inputs.
+
+    \item \textbf{\textcolor{Blue}{Explainable AI (XAI):}}
+    SHAP will explain the contribution of individual 
+    features to the model's predictions.
+
+    \item \textbf{\textcolor{Blue}{Uncertainty Quantification:}}
+    Probability calibration and an abstention mechanism 
+    will help limit overconfident predictions.
+
+    \item \textbf{\textcolor{Blue}{Retrieval-Augmented 
+    Generation (RAG):}}
+    A medical knowledge base will retrieve relevant 
+    information to support evidence-grounded explanations.
+
+    \item \textbf{\textcolor{Blue}{Large Language Model (LLM):}}
+    A pretrained or hosted LLM will generate structured 
+    educational explanations based on model outputs 
+    and retrieved medical knowledge.
+
+\end{itemize}
+
+\textbf{Proposed technologies:} Python, scikit-learn, 
+XGBoost, SHAP, Hugging Face, FAISS or ChromaDB, 
+and Streamlit.
+
+The final model selection and technical architecture 
+will be refined during the development and 
+experimentation phases.

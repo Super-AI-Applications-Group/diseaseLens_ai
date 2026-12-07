@@ -1,0 +1,45 @@
+% !TeX root = ../main.tex
+
+% !TeX root = ../main.tex
+
+\section{Evaluation Strategy}
+
+The proposed system will be evaluated across several 
+dimensions to assess its predictive performance, 
+robustness, explainability and reliability.
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+
+    \item \textbf{\textcolor{Blue}{Classification Performance:}}
+    Accuracy, precision, macro-averaged recall, F1-score, 
+    top-3 accuracy and confusion matrices.
+
+    \item \textbf{\textcolor{Blue}{Model Comparison:}}
+    Cross-validation will be used to compare the 
+    performance of the proposed classification algorithms.
+
+    \item \textbf{\textcolor{Blue}{Anomaly Detection:}}
+    Isolation Forest will be evaluated using deliberately 
+    constructed atypical and out-of-scope clinical cases.
+
+    \item \textbf{\textcolor{Blue}{Uncertainty Evaluation:}}
+    Probability calibration and abstention performance 
+    will be assessed to identify overconfident predictions.
+
+    \item \textbf{\textcolor{Blue}{Bias and Fairness:}}
+    Model performance will be compared across synthetic 
+    demographic groups, including age, sex and 
+    geographical regions.
+
+    \item \textbf{\textcolor{Blue}{RAG and LLM Evaluation:}}
+    Generated explanations will be assessed for factual 
+    accuracy, relevance, source consistency and hallucinations.
+
+\end{itemize}
+
+Independent synthetic test cases will be designed to 
+reduce the risk of data leakage and overly optimistic 
+performance estimates.
+
+Results obtained from synthetic data will not be 
+considered evidence of clinical validity.
